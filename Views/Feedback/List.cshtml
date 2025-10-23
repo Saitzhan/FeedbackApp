@@ -1,0 +1,18 @@
+﻿@model IEnumerable<FeedbackApp.Models.Feedback>
+<h2>Все сообщение</h2>
+
+<table border="1" cellpadding="5">
+    <tr>
+        <th>Имя</th>
+        <th>Email</th>
+        <th>Сообщение</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Name</td>
+            <td>@item.Email</td>
+            <td>@item.Message</td>
+        </tr>
+    }
+</table>        
